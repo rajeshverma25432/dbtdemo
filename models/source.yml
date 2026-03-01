@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: demo1
+    database: testdb  # Specifies the database
+    schema: dbo
+    tables:
+    - name: customer
